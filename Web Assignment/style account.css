@@ -1,0 +1,32 @@
+.profile-container{
+max-width:400px;
+margin:20px auto;
+font-family:Arial,sans-serif;
+display:flex;
+flex-direction:column;
+gap:15px;
+}
+
+
+.info-card{
+background-color:#f5f5f5;
+padding:15px 20px;
+border-radius:12px;
+display:flex;
+flex-direction:column;
+box-shadow:01px 3px rgba(0,0,0,0.05);
+}
+
+
+.label{
+font-size:14px;
+color:#999;
+margin-bottom:5px;
+}
+
+
+.value{
+font-size:18px;
+font-weight:bold;
+color:#333;
+}
